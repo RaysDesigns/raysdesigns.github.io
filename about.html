@@ -1,53 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me - Raymond Kenny's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery.js/dist/css/lightgallery.min.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Raymond Kenny</title>
+  <meta name="description" content="Raymond Kenny is a multidisciplinary graphic designer building immersive brand systems, marketing, motion, and digital experiences." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 </head>
-<body class="about-page">
+<body>
 
-    <nav id="navbar">
-        <img class="navbar-logo" src="https://i.postimg.cc/qvZdQPr3/Logo-name.png" alt="Logo" id="logo">
-        <ul>
-            <li><a href="index.html" class="nav-link">Home</a></li>
-            <li><a href="works.html" class="nav-link">My Work</a></li>
-            <li><a href="about.html" class="nav-link active">About Me</a></li>
-            <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-    </nav>
+  <nav class="nav">
+    <a class="nav__brand" href="index.html"><span class="dot"></span>Raymond Kenny</a>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" aria-label="Open menu"><span></span><span></span></button>
+  </nav>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+  </div>
 
-<header class="about-hero-header">
-    <div class="about-hero-content">
-        <h1>About</h1>
-        <!-- Add any additional content -->
-    </div>
-</header>
+  <!-- ============ ABOUT HERO ============ -->
+  <header class="work-hero container">
+    <span class="eyebrow reveal">About · Raymond Kenny</span>
+    <h1 class="display reveal" style="margin-top:1.25rem; margin-bottom:1.5rem">
+      The <em>whole brand,</em><br>not just the logo.
+    </h1>
+    <p class="reveal" style="max-width:60ch">
+      Graphic designer based in Wixom, Michigan — blending branding, social media
+      marketing, and web development to create visuals that captivate and perform.
+    </p>
+  </header>
 
-<main class="content-area-about">
-        <div class="dynamic-shadow">
-        <div class="about-container">
-            <div class="left-column">
-                <img src="https://i.postimg.cc/0QkHsLgs/image03.png" alt="Raymond Kenny" class="profile-picture">
-            </div>
-            <div class="right-column">
-                <div class="bio-message">
-                    <p>Hello, I'm Raymond Kenny, a passionate graphic designer who enjoys exploring diverse avenues of artistic expression. With a penchant for creativity, I continuously seek out new ways to bring unique ideas to life. Through my work, I strive to blend innovative design concepts with a touch of visual magic, aiming to captivate and inspire. Welcome to my portfolio, where you'll discover a collection of my artistic endeavors and witness the boundless possibilities of design.</p>
-                    <p class="skills-title">SKILLED IN:</p>
-                    <p class="skills-list">After Effects, InDesign, Photoshop, Illustrator, Premier, Canva, Figma, CSS, HTML5, & Javascript</p>
-                </div>
-            </div>
+  <!-- ============ ABOUT BODY ============ -->
+  <section class="container">
+    <div class="about-grid">
+      <div class="about-portrait reveal">
+        <img src="https://i.postimg.cc/QCg2QG3R/Portrait.png" alt="Raymond Kenny portrait" loading="lazy" />
+      </div>
+      <div class="about-text">
+        <span class="eyebrow reveal">The short version</span>
+        <h2 class="display reveal" style="margin-top:1rem">
+          Hi, I'm <em>Raymond.</em>
+        </h2>
+        <p class="lead reveal" style="margin-top:1.5rem">
+          As a passionate graphic designer, I enjoy exploring diverse avenues of
+          artistic expression and continuously seek new ways to bring unique ideas
+          to life. With a strong commitment to creativity and excellence, I strive
+          to blend innovative design concepts with practical solutions.
+        </p>
+        <p class="reveal" style="margin-top:1.25rem">
+          My experience across graphic design, social media marketing, and web
+          development includes leading marketing at Hamaton Inc, designing for Fox
+          Hills Golf &amp; Banquet, and growing Spice Merchants' Facebook visits by
+          174% through creative campaigns and product photography.
+        </p>
+
+        <div class="about-stats reveal">
+          <div><div class="num">3.71</div><div class="label">GPA · Cum Laude</div></div>
+          <div><div class="num">174%</div><div class="label">Facebook Visits</div></div>
+          <div><div class="num">2023</div><div class="label">B.A. Graphic Design</div></div>
+          <div><div class="num">MI</div><div class="label">Wixom · Metro Detroit</div></div>
         </div>
+        <div style="margin-top:2rem" class="reveal">
+          <a href="resume.html" class="btn btn--ghost" data-magnetic="0.3">
+            View resume &amp; download PDF
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
     </div>
-    
 
+    <div class="divider"></div>
 
-    <!-- Footer from your index page -->
+    <!-- Experience -->
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Experience</span>
+        <h2 class="display">Where I've <em>worked.</em></h2>
+      </div>
+    </div>
 
-    <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lightgallery.js/dist/js/lightgallery.min.js"></script>
+    <div class="timeline">
+      <div class="timeline__block reveal">
+        <div class="timeline__when">Mar 2025 — Present</div>
+        <div>
+          <h3 class="timeline__role">Graphic Designer &amp; Marketing Specialist</h3>
+          <div class="timeline__org">Hamaton Inc · Wixom, MI</div>
+        </div>
+      </div>
+      <div class="timeline__block reveal">
+        <div class="timeline__when">Mar 2023 — Mar 2025</div>
+        <div>
+          <h3 class="timeline__role">Graphic Designer and Maintenance</h3>
+          <div class="timeline__org">Fox Hills Golf &amp; Banquet · Plymouth, MI</div>
+        </div>
+      </div>
+      <div class="timeline__block reveal">
+        <div class="timeline__when">Sept 2022 — Mar 2025</div>
+        <div>
+          <h3 class="timeline__role">Social Media Marketing Assistant</h3>
+          <div class="timeline__org">Spice Merchants of Northville · Northville, MI</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Philosophy -->
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Approach</span>
+        <h2 class="display">How I work.</h2>
+      </div>
+      <p class="reveal">Three quiet principles that show up in everything I make.</p>
+    </div>
+
+    <div class="disciplines">
+      <div class="discipline reveal">
+        <span class="discipline__num">01 —</span>
+        <h3 class="discipline__title">Systems before assets.</h3>
+        <div class="discipline__tags">
+          <span>Identity</span><span>Structure</span><span>Reusability</span>
+        </div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">02 —</span>
+        <h3 class="discipline__title">Quiet, until it matters.</h3>
+        <div class="discipline__tags">
+          <span>Editorial thinking</span><span>Hierarchy</span><span>Intentional Motion</span>
+        </div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">03 —</span>
+        <h3 class="discipline__title">Built to ship.</h3>
+        <div class="discipline__tags">
+          <span>Production-Ready</span><span>Code-Aware</span><span>Scalable execution</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Toolkit -->
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Toolkit</span>
+        <h2 class="display">What I use, what I lean on.</h2>
+      </div>
+      <p class="reveal">Tools are a means, not the message. These are the ones I reach for most.</p>
+    </div>
+
+    <div class="resume" style="grid-template-columns: 1fr;">
+      <div>
+        <div class="resume__card reveal">
+          <h4>Practical</h4>
+          <ul>
+            <li>Graphic Design</li>
+            <li>Branding &amp; Advertisements</li>
+            <li>Social Media Marketing</li>
+            <li>Collateral &amp; Print Materials</li>
+            <li>Motion Graphics &amp; Animation</li>
+            <li>Packaging Design</li>
+            <li>Concept Development</li>
+          </ul>
+        </div>
+        <div class="resume__card reveal">
+          <h4>Technical</h4>
+          <ul>
+            <li>Adobe Creative Suite</li>
+            <li>Canva</li>
+            <li>Meta Business Suite</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Microsoft Office Suite</li>
+            <li>Figma &amp; Prototyping Tools</li>
+            <li>Mailchimp</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta">
+        <h2 class="display reveal">
+          Want to <em>work together?</em>
+        </h2>
+        <div class="reveal">
+          <a href="contact.html" class="btn" data-magnetic="0.3">Get in touch <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Raymond Kenny</span>
+        <ul class="footer__socials" style="list-style:none">
+          <li><a href="mailto:raymondjkennyiii@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="resume.html">Resume ↗</a></li>
+        </ul>
+        <span>Wixom, MI · Working worldwide</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morgan's Batch — Web Design &amp; Development · Raymond Kenny</title>
+  <meta name="description" content="Designed and coded the Morgan's Batch brand website — homepage, flavors, event orders, and a clear path to order cookies online." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../assets/css/main.css" />
+
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="nav__brand" href="../index.html"><span class="dot"></span>Raymond Kenny</a>
+    <ul class="nav__links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../work.html">Work</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../resume.html">Resume</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" aria-label="Open menu"><span></span><span></span></button>
+  </nav>
+  <div class="menu">
+    <a href="../index.html">Home</a>
+    <a href="../work.html">Work</a>
+    <a href="../about.html">About</a>
+    <a href="../resume.html">Resume</a>
+    <a href="../contact.html">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="case-hero">
+    <div class="case-hero__bg">
+      <img src="https://i.postimg.cc/gjPcRqFM/IMG-1385.jpg" alt="Morgan's Batch cookie box" />
+    </div>
+    <div class="container">
+      <div class="case-hero__meta reveal">
+        <span>Digital · Web</span>
+        <span>Design + Code</span>
+        <span>2026</span>
+        <span>Morgan's Batch</span>
+      </div>
+      <h1 class="display reveal" style="margin-bottom:1.5rem">
+        Morgan's Batch —<br>a brand site baked to <em>order</em>.
+      </h1>
+      <p class="lead reveal">
+        Designed and coded the full website for a small-batch cookie brand —
+        warm storytelling, clear navigation, and a direct path from browse to order.
+      </p>
+      <div class="reveal" style="margin-top:1.5rem">
+        <a class="btn" href="https://staging.d1a9y3adrkwl74.amplifyapp.com/index.html" target="_blank" rel="noopener noreferrer" data-magnetic="0.3">
+          View live site <span class="arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- OVERVIEW -->
+  <section class="container">
+    <div class="case-overview">
+      <div>
+        <span class="eyebrow reveal">Overview</span>
+        <h2 class="display reveal" style="margin-top:1rem">From bakery brand to working website.</h2>
+      </div>
+      <div>
+        <p class="lead reveal">
+          Morgan's Batch needed a site that felt handmade and approachable —
+          the same energy as cookies mixed by hand — while making it easy to explore
+          flavors, plan event orders, and place an order online.
+        </p>
+        <p class="reveal" style="margin-top:1rem">
+          I designed and coded the experience end-to-end: homepage hero, flavors,
+          event &amp; party orders, about, contact, and integration with a secure
+          order form. Built as a lightweight, hand-coded site so it stays fast and easy to update.
+        </p>
+      </div>
+    </div>
+
+    <div class="case-details">
+      <div class="reveal"><h4>Client</h4><p>Morgan's Batch</p></div>
+      <div class="reveal"><h4>Role</h4><p>Designer · Developer</p></div>
+      <div class="reveal"><h4>Stack</h4><p>HTML · CSS · JS · Amplify</p></div>
+      <div class="reveal"><h4>Year</h4><p>2026</p></div>
+    </div>
+  </section>
+
+  <!-- SITE MAP / FEATURES -->
+  <section class="container">
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Site structure</span>
+        <h2 class="display">Every page has a job.</h2>
+      </div>
+      <p class="reveal">A small site with clear paths — discover the brand, pick a flavor, plan an event, or order.</p>
+    </div>
+
+    <div class="disciplines">
+      <div class="discipline reveal">
+        <span class="discipline__num">01 —</span>
+        <h3 class="discipline__title">Home — brand story &amp; CTAs</h3>
+        <div class="discipline__tags"><span>Hero</span><span>Order</span><span>Flavors</span></div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">02 —</span>
+        <h3 class="discipline__title">Flavors — the menu online</h3>
+        <div class="discipline__tags"><span>Product</span><span>Browse</span></div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">03 —</span>
+        <h3 class="discipline__title">Event &amp; party orders</h3>
+        <div class="discipline__tags"><span>Gift boxes</span><span>Occasions</span></div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">04 —</span>
+        <h3 class="discipline__title">About &amp; contact</h3>
+        <div class="discipline__tags"><span>Story</span><span>Reach out</span></div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">05 —</span>
+        <h3 class="discipline__title">Order flow</h3>
+        <div class="discipline__tags"><span>Jotform</span><span>Secure</span></div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">06 —</span>
+        <h3 class="discipline__title">Responsive &amp; accessible</h3>
+        <div class="discipline__tags"><span>Mobile nav</span><span>Skip link</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL -->
+  <section class="container">
+    <div class="case-fullbleed reveal" style="height:60vh">
+      <img src="https://i.postimg.cc/gjPcRqFM/IMG-1385.jpg" alt="Morgan's Batch — box of cookies with brand logo" />
+    </div>
+    <p class="reveal" style="margin-top:1.25rem; text-align:center">
+      <a href="https://staging.d1a9y3adrkwl74.amplifyapp.com/index.html" target="_blank" rel="noopener noreferrer" style="font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-dim)">
+        staging.d1a9y3adrkwl74.amplifyapp.com ↗
+      </a>
+    </p>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="container">
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Approach</span>
+        <h2 class="display">Warm brand, clear conversion.</h2>
+      </div>
+      <p class="reveal">
+        The visual language leans soft and bakery-forward — product photography,
+        approachable type, and simple CTAs — so first-time visitors know what to
+        do without a hard sell. Event orders get their own path for celebrations;
+        everyday orders go straight to the form.
+      </p>
+    </div>
+
+    <div class="mosaic mosaic--fit mosaic--frameless">
+      <figure class="span-3 ratio-wide reveal">
+        <img src="https://i.postimg.cc/nz9TNv5Y/morgansbatch.png" alt="Morgan's Batch logo" loading="lazy" />
+      </figure>
+      <figure class="span-3 ratio-wide reveal">
+        <img src="https://i.postimg.cc/gjPcRqFM/IMG-1385.jpg" alt="Morgan's Batch product photography used on the site" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="container">
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Toolkit</span>
+        <h2 class="display">Designed and shipped by hand.</h2>
+      </div>
+      <p class="reveal">No heavy framework — a clean static build hosted on Amplify.</p>
+    </div>
+
+    <div class="tag-row reveal">
+      <span>UI Design</span>
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>Vanilla JS</span>
+      <span>Responsive Layout</span>
+      <span>AWS Amplify</span>
+      <span>Jotform Order Flow</span>
+    </div>
+  </section>
+
+  <!-- RELATED -->
+  <section class="container">
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Keep exploring</span>
+        <h2 class="display">Related projects.</h2>
+      </div>
+      <p class="reveal">App branding and brand systems alongside this build.</p>
+    </div>
+
+    <div class="related">
+      <a class="project-card reveal" href="interface-design-systems.html" data-tilt>
+        <span class="project-card__tag">App Branding</span>
+        <div class="project-card__media">
+          <img src="https://i.postimg.cc/4NqWJKnN/Apps.png" alt="App branding and visual design" loading="lazy" />
+        </div>
+        <div class="project-card__body">
+          <div><h3 class="title">App Branding &amp; Visual Design</h3><div class="meta"><span>Color · Backgrounds</span></div></div>
+          <span class="project-card__cta" aria-hidden="true">→</span>
+        </div>
+      </a>
+      <a class="project-card reveal" href="spice-merchants.html" data-tilt>
+        <span class="project-card__tag">Marketing</span>
+        <div class="project-card__media">
+          <img src="https://i.postimg.cc/7LnhT4pV/d5d30647.jpg" alt="Spice Merchants campaign" loading="lazy" />
+        </div>
+        <div class="project-card__body">
+          <div><h3 class="title">Spice Merchants</h3><div class="meta"><span>Social</span></div></div>
+          <span class="project-card__cta" aria-hidden="true">→</span>
+        </div>
+      </a>
+      <a class="project-card reveal" href="coffee-bean.html" data-tilt>
+        <span class="project-card__tag">Brand</span>
+        <div class="project-card__media">
+          <img src="https://i.postimg.cc/fRBnsS11/8b5cc596-817e-465e-b3d3-e4a47fddb6b3-rw-600.jpg" alt="Coffee Bean logo system" loading="lazy" />
+        </div>
+        <div class="project-card__body">
+          <div><h3 class="title">Coffee Bean &amp; Coaster</h3><div class="meta"><span>Brand · College</span></div></div>
+          <span class="project-card__cta" aria-hidden="true">→</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta">
+        <h2 class="display reveal">Need a brand site that <em>works</em>?</h2>
+        <div class="reveal">
+          <a href="../contact.html" class="btn" data-magnetic="0.3">Start a Project <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Raymond Kenny</span>
+        <ul class="footer__socials" style="list-style:none">
+          <li><a href="mailto:raymondjkennyiii@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+        <span>Detroit, MI · Working worldwide</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

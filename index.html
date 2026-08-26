@@ -1,89 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - Raymond Kenny's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery.js/dist/css/lightgallery.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raymond Kenny — Brand · Marketing · Motion · Digital</title>
+  <meta name="description" content="Raymond Kenny is a multidisciplinary designer building immersive brands, marketing campaigns, packaging systems, motion, and digital experiences." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/main.css" />
+
+  <!-- Libs (CDN) -->
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 </head>
 <body>
- 
-    <nav id="navbar">
-        <img class="navbar-logo" src="https://i.postimg.cc/qvZdQPr3/Logo-name.png" alt="Logo" id="logo">
-        <ul>
-            <li><a href="index.html" class="nav-link active">Home</a></li>
-            <li><a href="works.html" class="nav-link">My Work</a></li>
-            <li><a href="about.html" class="nav-link">About Me</a></li>
-            <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-    </nav>
 
-    <header class="hero-header">
-        <div class="hero-content">
-            <h1>My Portfolio</h1>
-           
-            <!-- Add any additional content -->
-        </div>
-    </header>
+  <!-- ============ LOADER ============ -->
+  <div class="loader">
+    <div class="loader__count">Raymond <em>Kenny</em></div>
+  </div>
 
+  <!-- ============ NAV ============ -->
+  <nav class="nav">
+    <a class="nav__brand" href="index.html">
+      <span class="dot"></span>
+      Raymond Kenny
+    </a>
 
-   <main class="content-area">
-    <div id="lightgallery" class="content-area">
-        
-        <!-- Social Media Marketing !!!!!!!!!!!!!!!!!!!!!!DYNAMIC SHADOW -->
-        <div class="dynamic-shadow">
-        <div class="content-box" data-src="">
-            <h2>SOCIAL MEDIA MARKETING</h2>
-            <p>This includes captivating animations, immersive product presentations, and visually appealing photographs. My content creation skills aim to enhance visual appeal and increase audience engagement. I achieve this by following my Social Media Strategy.
-            </p>
-            <a href="works.html">
-                <img src="https://i.postimg.cc/sDvyCQw5/4.png" alt="Social Media Marketing">
-            </a>
-        </div>
-        </div>
-       
-        <!-- Motion Graphics -->
-        <div class="dynamic-shadow">
-        <div class="content-box" data-src="https://i.postimg.cc/SR6XFmCz/fab88d81.gif">
-            <h2>MOTION GRAPHICS</h2>
-            <p>A compilation that highlights my imaginative and enthralling motion graphics projects. By skillfully fuzing animation, visual effects, and narrative ingenuity, I bring concepts to life, giving rise to dynamic and captivating visual storytelling.</p>
-            <a href="works.html">
-                <img src="https://i.postimg.cc/SR6XFmCz/fab88d81.gif" alt="Motion Graphics">
-            </a>
-        </div>
-    </div>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
 
-        <!-- Graphic Designs -->
-        <div class="dynamic-shadow">
-        <div class="content-box" data-src="https://i.postimg.cc/KYH6kSGN/7f93a4db-43e5-465f-9707-de32c6b10913-rw-600.jpg">
-            <h2>GRAPHIC DESIGNS</h2>
-            <p>Shown is how I turn ideas about brands into actual visual designs. I mix creativity with clear brand messages. With these mock-ups and brand designs, I show that I pay close attention to details, understand design rules well, and am dedicated to making visual designs that connect with the right people.</p>
-            <a href="works.html">
-                <img src="https://i.postimg.cc/KYH6kSGN/7f93a4db-43e5-465f-9707-de32c6b10913-rw-600.jpg" alt="Graphic Design">
-            </a>
-        </div>
- </div>
+    <button class="nav__toggle" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </nav>
 
-        <!-- Web Design -->
-        <div class="dynamic-shadow">
-        <div class="content-box" data-src="https://i.postimg.cc/15WLcKyk/Modern-app-user-interface-laptop-mock-instagram-post-portrait.gif">
-            <h2>WEB DESIGN</h2>
-            <p>Showcased is my expertise in HTML5, JavaScript, and CSS, focusing on crafting engaging websites with an emphasis on their key components. This includes meticulously designed landing pages, user-friendly contact pages, and visually appealing galleries.</p>
-            <a href="works.html">
-                <img src="https://i.postimg.cc/15WLcKyk/Modern-app-user-interface-laptop-mock-instagram-post-portrait.gif" alt="Web Design">
-            </a>
-        </div>
-   </div>
+  <!-- Mobile menu -->
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero__gradient"></div>
+    <div class="hero__grain"></div>
+
+    <div class="container hero__inner">
+      <div class="reveal">
+        <span class="eyebrow">Multidisciplinary Designer & Marketing Specialist · Est. Detroit, MI</span>
       </div>
 
-  
-   </main>
+      <h1 class="display hero__title" aria-label="Designing immersive brands, campaigns, and digital experiences.">
+        <span class="split-line"><span>Designing immersive</span></span>
+        <span class="split-line"><span><em>brands, campaigns,</em></span></span>
+        <span class="split-line"><span>and digital experiences.</span></span>
+      </h1>
 
-    <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lightgallery.js/dist/js/lightgallery.min.js"></script>
-   
-   
+      <div class="hero__meta">
+        <div class="hero__sub reveal">
+          <span>Graphic Design</span>
+          <span>Marketing</span>
+          <span>Motion</span>
+          <span>Packaging</span>
+          <span>Web</span>
+          <span>Environmental</span>
+        </div>
+
+        <div class="hero__actions reveal">
+          <a href="work.html" class="btn" data-magnetic="0.3">
+            View Work
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="about.html" class="btn btn--ghost" data-magnetic="0.3">
+            About Me
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll reveal">
+        <span>Scroll to explore</span>
+        <span class="bar"></span>
+        <span>2026 — Portfolio</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Brand Systems</span>
+      <span>Packaging</span>
+      <span>Trade Show</span>
+      <span>Motion Design</span>
+      <span>Social Campaigns</span>
+      <span>Environmental</span>
+      <span>Web Design</span>
+      <span>Editorial</span>
+    </div>
+  </div>
+
+  <!-- ============ WORK CTA ============ -->
+  <section class="container" style="padding-block: clamp(3rem, 6vw, 5rem)">
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Work · 01</span>
+        <h2 class="display">Selected <em>case studies</em>.</h2>
+      </div>
+      <p class="reveal">
+        Brand systems, packaging, marketing campaigns, motion, and digital — organized
+        by craft on the work page.
+      </p>
+    </div>
+    <div class="reveal" style="margin-top:2rem">
+      <a href="work.html" class="btn" data-magnetic="0.3">
+        View all work
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ DISCIPLINES ============ -->
+  <section id="disciplines" class="container">
+    <div class="section-head">
+      <div class="meta reveal">
+        <span class="eyebrow">Capabilities · 02</span>
+        <h2 class="display">Six disciplines, <em>one system.</em></h2>
+      </div>
+      <p class="reveal">
+        I design across every touchpoint of a brand. From the shelf to the screen,
+        from the booth wall to the social feed — the work has to feel like one
+        cohesive idea.
+      </p>
+    </div>
+
+    <div class="disciplines">
+      <div class="discipline reveal">
+        <span class="discipline__num">01 —</span>
+        <h3 class="discipline__title">Brand Systems</h3>
+        <div class="discipline__tags">
+          <span>Identity</span><span>Logo</span><span>Guidelines</span>
+        </div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">02 —</span>
+        <h3 class="discipline__title">Packaging &amp; Product</h3>
+        <div class="discipline__tags">
+          <span>Labels</span><span>Boxes</span><span>SKU systems</span>
+        </div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">03 —</span>
+        <h3 class="discipline__title">Marketing &amp; Campaigns</h3>
+        <div class="discipline__tags">
+          <span>Social</span><span>Content</span><span>Ads</span>
+        </div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">04 —</span>
+        <h3 class="discipline__title">Motion &amp; Video</h3>
+        <div class="discipline__tags">
+          <span>Animation</span><span>Edit</span><span>Promo</span>
+        </div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">05 —</span>
+        <h3 class="discipline__title">Environmental Design</h3>
+        <div class="discipline__tags">
+          <span>Signage</span><span>Trade Show</span><span>Hospitality</span>
+        </div>
+      </div>
+      <div class="discipline reveal">
+        <span class="discipline__num">06 —</span>
+        <h3 class="discipline__title">Digital Experience</h3>
+        <div class="discipline__tags">
+          <span>Web</span><span>UI / UX</span><span>Frontend</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT TEASER ============ -->
+  <section class="container">
+    <div class="about-grid">
+      <div class="about-portrait reveal">
+        <img src="https://i.postimg.cc/QCg2QG3R/Portrait.png" alt="Raymond Kenny portrait" loading="lazy" />
+      </div>
+      <div class="about-text">
+        <span class="eyebrow reveal">About · 03</span>
+        <h2 class="display reveal" style="margin-top:1rem">
+          Creativity with <em>purpose.</em>
+        </h2>
+        <p class="lead reveal" style="margin-top:1.5rem">
+          I'm Raymond — a graphic designer who blends innovative concepts with practical
+          solutions across branding, social media marketing, and web development. I
+          strive to create visuals that captivate audiences while meeting aesthetic
+          and functional goals.
+        </p>
+        <div class="about-stats reveal">
+          <div><div class="num">3.71</div><div class="label">GPA · Cum Laude</div></div>
+          <div><div class="num">174%</div><div class="label">Facebook Visits</div></div>
+          <div><div class="num">2023</div><div class="label">B.A. Graphic Design</div></div>
+          <div><div class="num">MI</div><div class="label">Wixom · Metro Detroit</div></div>
+        </div>
+        <div style="margin-top:2.5rem; display:flex; gap:0.75rem; flex-wrap:wrap" class="reveal">
+          <a href="about.html" class="btn btn--ghost" data-magnetic="0.3">
+            Read the full story
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="resume.html" class="btn btn--ghost" data-magnetic="0.3">
+            View resume
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta">
+        <h2 class="display reveal">
+          Have a brand to <em>build?</em>
+          <br>Let's make it inevitable.
+        </h2>
+        <div class="reveal">
+          <a href="contact.html" class="btn" data-magnetic="0.3">
+            Start a Project
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Raymond Kenny</span>
+        <ul class="footer__socials" style="list-style:none">
+          <li><a href="mailto:raymondjkennyiii@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://raysdesigns.github.io" target="_blank" rel="noopener">Archive ↗</a></li>
+        </ul>
+        <span>Designed &amp; built by Raymond</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

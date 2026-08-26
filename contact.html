@@ -1,82 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Raymond Kenny's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery.js/dist/css/lightgallery.min.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Raymond Kenny</title>
+  <meta name="description" content="Get in touch with Raymond Kenny for design, marketing, motion, and digital projects." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 </head>
 <body>
-    <!-- Progress Loader -->
-<div id="progressLoader"></div>
-    <!-- Navigation from your index page -->
-    <nav id="navbar">
-        <img class="navbar-logo" src="https://i.postimg.cc/qvZdQPr3/Logo-name.png" alt="Logo" id="logo">
-        <ul>
-            <li><a href="index.html" class="nav-link">Home</a></li>
-            <li><a href="works.html" class="nav-link">My Work</a></li>
-            <li><a href="about.html" class="nav-link">About Me</a></li>
-            <li><a href="contact.html" class="nav-link active">Contact</a></li>
-        </ul>
-    </nav>
-<header class="contact-hero-header">
-    <div class="contact-hero-content">
-        <h1>Contact Page</h1>
-       
-        <!-- Add any additional content -->
-    </div>
-</header>
-    <main class="content-area">
-        
-        <div class="contact-container">
 
-            <div class="contact-message">
-                <h3>How To Reach Me</h3>
-                <p>You can either contact me via email or fill out this quick form. I would love to hear your inquiries or feedback about my work!</p>
-                <div class="contact-icons">
-                    <a href="mailto:raymondjkennyiii@gmail.com" class="email-icon" aria-label="Email me">
+  <nav class="nav">
+    <a class="nav__brand" href="index.html"><span class="dot"></span>Raymond Kenny</a>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" aria-label="Open menu"><span></span><span></span></button>
+  </nav>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+  </div>
 
+  <!-- HERO -->
+  <header class="work-hero container">
+    <span class="eyebrow reveal">Contact · 2025</span>
+    <h1 class="display reveal" style="margin-top:1.25rem; margin-bottom:1.5rem">
+      Let's make <em>something</em><br>thoughtful.
+    </h1>
+    <p class="reveal" style="max-width:60ch">
+      If you’re building something that needs clarity, restraint, and intentional design — branding, packaging, campaigns, motion, or digital experiences — I’d love to hear about it.    </p>
+  </header>
 
-                        <div class="email-icon"><img src="https://i.postimg.cc/nhZwsJw5/174857.png" ></div>
+  <!-- CONTACT BODY -->
+  <section class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="eyebrow reveal">Direct channels</span>
+        <h2 class="display reveal" style="margin-top:1rem">
+          The <em>fastest</em> way to reach me.
+        </h2>
+        <p class="lead reveal" style="margin-top:1.5rem">
+          Email is best for project inquiries. LinkedIn works for quick intros. The
+          form on the right lands in the same inbox.
+        </p>
 
-                        
-                    </a>
-                    <a href="https://www.linkedin.com/in/raymond-kenny/" class="linkedin-icon" target="_blank" aria-label="Visit my LinkedIn">
-                        <div class="linkedin-icon"><img src="https://i.postimg.cc/m2752DVC/174858.png" ></div>
-
-                        
-                    </a>
-                </div>
+        <div class="contact-channels" style="margin-top:2.5rem">
+          <a href="mailto:raymondjkennyiii@gmail.com" class="reveal">
+            <div>
+              <span class="label">Email</span>
+              <span class="value">raymondjkennyiii@gmail.com</span>
             </div>
-            <div class="dynamic-shadow">
-            <div class="contact-form">
-                <form id="contact-form" action="https://formspree.io/f/mayrpnzg" method="POST">
-                    <input type="hidden" name="_subject" value="New submission from Portfolio Website!" />
-                    <input type="text" name="_gotcha" style="display:none" />
-                    
-                    <label for="name">Name:</label>
-                    <input type="text" id="name" name="name" required>
-                
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="_replyto" required>
-                
-                    <label for="message">Feedback and inquiries:</label>
-                    <textarea id="message" name="message" required></textarea>
-                
-                    <button type="submit" class="submit-btn">Submit</button>
-                </form>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener" class="reveal">
+            <div>
+              <span class="label">LinkedIn</span>
+              <span class="value">/in/raymond-kenny</span>
             </div>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://raysdesigns.github.io" target="_blank" rel="noopener" class="reveal">
+            <div>
+              <span class="label">Archive</span>
+              <span class="value">raysdesigns.github.io</span>
             </div>
+            <span aria-hidden="true">↗</span>
+          </a>
         </div>
 
+        <div class="tag-row reveal" style="margin-top:3rem">
+          <span>Open for freelance</span>
+          <span>Open for full-time</span>
+          <span>Detroit · Remote</span>
+        </div>
+      </div>
 
-    </main>
+      <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/mayrpnzg" method="POST">
+        <input type="hidden" name="_subject" value="New inquiry from portfolio site" />
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
 
-    <!-- Footer from your index page -->
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
 
-    <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lightgallery.js/dist/js/lightgallery.min.js"></script>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="_replyto" placeholder="you@studio.com" required />
+        </div>
+
+        <div class="form-field">
+          <label for="kind">Project Type</label>
+          <input type="text" id="kind" name="project_type" placeholder="Brand · Packaging · Motion · Web · Other" />
+        </div>
+
+        <div class="form-field">
+          <label for="message">Tell me about it</label>
+          <textarea id="message" name="message" placeholder="Goals, audience, timeline — whatever helps." required></textarea>
+        </div>
+
+        <button type="submit" class="btn" data-magnetic="0.3" style="margin-top:0.5rem">
+          Send Message
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+
+        <p style="margin-top:1.25rem; font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--text-faint)">
+          Form delivered via Formspree · Your info stays private
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="padding-top:0; border:0">
+        <span>© 2025 Raymond Kenny</span>
+        <ul class="footer__socials" style="list-style:none">
+          <li><a href="mailto:raymondjkennyiii@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+        <span>Detroit, MI · Working worldwide</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
