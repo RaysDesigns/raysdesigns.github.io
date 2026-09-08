@@ -261,6 +261,10 @@ function getLightboxGallery(img) {
   if (photoSlide) {
     return [...photoSlide.querySelectorAll(".photo-slide__item img")].filter((el) => el.src);
   }
+  const phoneCarousel = img.closest("[data-phone-carousel]");
+  if (phoneCarousel) {
+    return [...phoneCarousel.querySelectorAll(".phone-carousel__slide img")].filter((el) => el.src);
+  }
   const carousel = img.closest("[data-box-carousel]");
   if (carousel) {
     return [...carousel.querySelectorAll(".box-carousel__item img")].filter((el) => el.src);
@@ -908,6 +912,100 @@ function initPhotoSlides() {
   });
 }
 
+/* ---------- Phone carousel (Instagram-style slide deck) ---------- */
+function initPhoneCarousels() {
+  const carousels = document.querySelectorAll("[data-phone-carousel]");
+  if (!carousels.length) return;
+
+  carousels.forEach((root) => {
+    const track = root.querySelector(".phone-carousel__track");
+    const viewport = root.querySelector(".phone-carousel__viewport");
+    const slides = [...root.querySelectorAll(".phone-carousel__slide")];
+    const prevBtn = root.querySelector("[data-slide-prev]");
+    const nextBtn = root.querySelector("[data-slide-next]");
+    const countEl = root.querySelector("[data-slide-count]");
+    const dotsWrap = root.querySelector(".phone-carousel__dots");
+    if (!track || !viewport || slides.length < 2 || !prevBtn || !nextBtn) return;
+
+    const total = slides.length;
+    let index = 0;
+    let touchStartX = 0;
+
+    if (dotsWrap && !dotsWrap.children.length) {
+      slides.forEach((_, i) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "phone-carousel__dot";
+        dot.setAttribute("aria-label", `Go to slide ${i + 1}`);
+        dot.addEventListener("click", () => {
+          index = i;
+          render();
+        });
+        dotsWrap.appendChild(dot);
+      });
+    }
+
+    const dots = dotsWrap ? [...dotsWrap.querySelectorAll(".phone-carousel__dot")] : [];
+
+    const syncLightbox = () => {
+      slides.forEach((slide, i) => {
+        const img = slide.querySelector("img");
+        if (!img) return;
+        slide.classList.toggle("is-active", i === index);
+        if (i === index) {
+          img.setAttribute("data-lightbox", "");
+          img.removeAttribute("data-no-lightbox");
+          img.classList.add("lightbox-trigger");
+        } else {
+          img.removeAttribute("data-lightbox");
+          img.setAttribute("data-no-lightbox", "");
+          img.classList.remove("lightbox-trigger");
+        }
+      });
+    };
+
+    const render = () => {
+      track.style.transform = `translateX(-${index * 100}%)`;
+      if (countEl) countEl.textContent = `${index + 1} / ${total}`;
+      prevBtn.disabled = index === 0;
+      nextBtn.disabled = index === total - 1;
+      dots.forEach((dot, i) => dot.classList.toggle("is-active", i === index));
+      syncLightbox();
+    };
+
+    const go = (dir) => {
+      const next = index + dir;
+      if (next < 0 || next >= total) return;
+      index = next;
+      render();
+    };
+
+    prevBtn.addEventListener("click", () => go(-1));
+    nextBtn.addEventListener("click", () => go(1));
+
+    viewport.addEventListener(
+      "touchstart",
+      (e) => {
+        touchStartX = e.touches[0].clientX;
+      },
+      { passive: true }
+    );
+
+    viewport.addEventListener(
+      "touchend",
+      (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) < 40) return;
+        go(dx < 0 ? 1 : -1);
+      },
+      { passive: true }
+    );
+
+    root.classList.add("is-ready");
+    render();
+  });
+}
+
 /* ---------- Init all ---------- */
 document.addEventListener("DOMContentLoaded", () => {
   initLenis();
@@ -925,5 +1023,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initBoxCarousels();
   initKitStacks();
   initPhotoSlides();
+  initPhoneCarousels();
   initPrintFlips();
 });
