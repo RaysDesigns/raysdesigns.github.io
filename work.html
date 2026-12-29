@@ -4,518 +4,206 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Work — Raymond Kenny</title>
-  <meta name="description" content="Selected work by Raymond Kenny across brand systems, packaging, marketing, motion, and digital." />
-
+  <meta name="description" content="Marketing, brand, video, and web projects by Raymond Kenny." />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/main.css" />
-
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="nav">
-    <a class="nav__brand" href="index.html"><span class="dot"></span>Raymond Kenny</a>
-    <ul class="nav__links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="work.html">Work</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <button class="nav__toggle" aria-label="Open menu"><span></span><span></span></button>
-  </nav>
-  <div class="menu">
-    <a href="index.html">Home</a>
-    <a href="work.html">Work</a>
-    <a href="about.html">About</a>
-    <a href="resume.html">Resume</a>
-    <a href="contact.html">Contact</a>
-  </div>
-
-  <header class="work-hero container">
-    <span class="eyebrow reveal">Index · 2019 — 2026</span>
-    <h1 class="display reveal" style="margin-top:1.25rem; margin-bottom:1.5rem">
-      Work, <em>organized</em> by craft —<br>not by employer.
-    </h1>
-    <p class="reveal" style="max-width:60ch">
-      A minimal index of projects and campaigns. Each case study opens into the
-      full gallery, process, and deliverables.
-    </p>
+  <header class="nav">
+    <nav class="container nav__inner" aria-label="Main">
+      <a class="nav__brand" href="index.html">Raymond Kenny</a>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html" aria-current="page">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button type="button" class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </nav>
+    <div class="menu" id="mobile-menu" hidden>
+      <div class="container">
+        <a href="index.html">Home</a>
+        <a href="work.html" aria-current="page">Work</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
   </header>
 
-  <div class="work-tabs">
-    <div class="container">
-      <div class="work-tabs__inner">
-        <a class="work-tab active" href="#graphic-design">Graphic Design</a>
-        <a class="work-tab" href="#marketing">Marketing</a>
-        <a class="work-tab" href="#motion">Motion &amp; Video</a>
-        <a class="work-tab" href="#digital">Digital</a>
+  <main id="main">
+<section class="container page-head">
+      <h1>Work</h1>
+      <p class="lead">Campaigns, brand systems, video, and digital projects.</p>
+    </section>
+    <section class="container section">
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="marketing" aria-pressed="false">Marketing</button>
+        <button type="button" class="filter" data-filter="brand" aria-pressed="false">Brand &amp; Packaging</button>
+        <button type="button" class="filter" data-filter="video" aria-pressed="false">Video &amp; Motion</button>
+        <button type="button" class="filter" data-filter="digital" aria-pressed="false">Web &amp; Digital</button>
       </div>
-    </div>
-  </div>
-
-
-  <!-- ============ GRAPHIC DESIGN ============ -->
-  <section id="graphic-design" class="work-section container">
-    <div class="work-section__head">
-      <span class="eyebrow reveal">01 — Graphic Design</span>
-      <h2 class="display reveal">Brand systems, packaging, and print.</h2>
-      <p class="reveal" style="max-width:60ch">
-        Hospitality identities, packaging ecosystems, and print systems —
-        designed to feel cohesive from the shelf to the signage.
-      </p>
-    </div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">A · Packaging &amp; Product Branding</h3>
-      <p class="reveal">A scalable packaging system for Hamaton — one structure, many brands, perfect shelf consistency.</p>
-    </div>
-
-    <div class="work-projects">
-      <article class="editorial reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Hamaton — Customer-Branded Packaging</span>
-          <h3 class="display" style="margin-top:1rem">One box. Hundreds of brands. Zero compromise.</h3>
-          <p>
-            Hamaton supplies private-label tire-valve programs to dozens of OEMs and retailers.
-            The challenge: a packaging system that lets a customer's brand take the lead while
-            keeping Hamaton's product hierarchy, callouts, and barcode zones perfectly consistent.
-          </p>
-          <div class="role-list">
-            <span>Packaging</span><span>Templating</span><span>Stickers</span><span>Magnets</span><span>Labels</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/hamaton.html" data-magnetic="0.3">See the system →</a>
-          </div>
+      <div class="project-grid project-grid--3">
+      <a class="card" href="case-studies/hamaton-sun-auto-tpms.html" data-category="marketing video">
+        <div class="card__media">
+          <img src="assets/img/sun-auto-video.jpg" alt="" loading="lazy" />
+          <span class="card__play" aria-hidden="true">▶</span>
         </div>
-        <a class="editorial__visual contain" href="case-studies/hamaton.html" aria-label="Hamaton packaging case study">
-          <img src="https://i.postimg.cc/WtR0PV3K/grid.png" alt="Hamaton packaging hero" loading="lazy" />
-        </a>
-      </article>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">B · Brand Systems &amp; Environmental Design</h3>
-      <p class="reveal">Hospitality identities and wayfinding for Fox Hills — plus a college brand project for Coffee Bean &amp; Coaster.</p>
-    </div>
-
-
-    <div class="work-projects">
-      <article class="editorial reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Fox Hills Golf &amp; Banquet</span>
-          <h3 class="display" style="margin-top:1rem">Course maps, menus, and the look of an entire venue.</h3>
-          <p>
-            A complete visual system spanning three courses and a banquet center. The course map series translates aerial topography into elegant, golfer-readable
-            art — paired with editorial menus and merch that hold the same voice.
-          </p>
-          <div class="role-list">
-            <span>Brand Identity</span><span>Print</span><span>Wayfinding</span><span>Menu Design</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/fox-hills.html" data-magnetic="0.3">Read the case study →</a>
-          </div>
+        <div class="card__body">
+          <span class="card__meta">Hamaton · Sun Auto Tire</span>
+          <h3>Sun Auto Waiting-Room Video</h3>
+          <p>A sponsored TPMS spot shown in 400+ shop waiting rooms.</p>
         </div>
-        <a class="editorial__visual" href="case-studies/fox-hills.html" aria-label="Fox Hills case study">
-          <img src="https://i.postimg.cc/kMQZYgpw/IMG-1451.jpg" alt="Fox Hills course map" loading="lazy" />
-        </a>
-      </article>
-
-      <article class="editorial editorial--reverse reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Coffee Bean &amp; Coaster · College Project</span>
-          <h3 class="display" style="margin-top:1rem">A college brief — logo first, then a full brand system.</h3>
-          <p>
-            Not a live client. A college design assignment: invent the company, design
-            the logo, then build the brand across packaging, merchandise, and signage
-            for a fictional coffee roaster.
-          </p>
-          <div class="role-list">
-            <span>Logo Design</span><span>Brand Identity</span><span>Packaging</span><span>Merch</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/coffee-bean.html" data-magnetic="0.3">View case study →</a>
-          </div>
+      </a>
+      <a class="card" href="case-studies/hamaton-trade-show.html" data-category="marketing brand">
+        <div class="card__media">
+          <img src="https://i.postimg.cc/KzXd6H3Q/IMG-3997.avif" alt="" loading="lazy" />
         </div>
-        <a class="editorial__visual contain" href="case-studies/coffee-bean.html" aria-label="Coffee Bean case study" style="background:linear-gradient(160deg,#1e1814,#0c0a09)">
-          <img src="https://i.postimg.cc/fRBnsS11/8b5cc596-817e-465e-b3d3-e4a47fddb6b3-rw-600.jpg" alt="Coffee Bean logo system" loading="lazy" />
-        </a>
-      </article>
-    </div>
-
-  </section>
-
-  <!-- ============ MARKETING ============ -->
-  <section id="marketing" class="work-section container">
-    <div class="work-section__head">
-      <span class="eyebrow reveal">02 — Marketing</span>
-      <h2 class="display reveal">Campaigns that move metrics.</h2>
-      <p class="reveal" style="max-width:60ch">
-        CRM, email, LinkedIn, social campaigns, and trade-show experiences — all built to
-        carry one campaign idea across every channel.
-      </p>
-    </div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">A · Hamaton Digital Media Marketing</h3>
-      <p class="reveal">CRM, email, LinkedIn, and analytics that show what the audience actually engages with.</p>
-    </div>
-
-    <div class="digital-media reveal">
-      <span class="eyebrow">Hamaton USA · CRM · Email · LinkedIn</span>
-      <h3 class="display" style="margin-top:1rem">Keep the list warm. Watch what lands.</h3>
-      <p>
-        I run Hamaton’s digital marketing loop: HubSpot CRM, email news blasts, and
-        event outreach. That includes coordinating SEMA meetings by email and inviting
-        70+ guests to a 10 years of Hamaton celebration and customer appreciation —
-        then tracking opens and RSVPs in HubSpot so follow-up is based on who
-        actually engaged.
-      </p>
-      <p>
-        On LinkedIn I publish for
-        <a href="https://www.linkedin.com/company/hamatonusa/" target="_blank" rel="noopener noreferrer">Hamaton USA</a>,
-        then read post analytics to see what technicians, dealers, and partners respond to.
-        That signal decides the next focus: product how-tos, technical support, field stories,
-        or company milestones.
-      </p>
-      <div class="role-list">
-        <span>HubSpot</span><span>CRM</span><span>Email Marketing</span><span>News Blasts</span>
-        <span>Event Outreach</span><span>RSVP Tracking</span><span>LinkedIn</span>
-        <span>Social Analytics</span><span>Content Strategy</span>
+        <div class="card__body">
+          <span class="card__meta">Hamaton</span>
+          <h3>SEMA Trade Show Booth</h3>
+          <p>Booth graphics and product-launch panels for SEMA and AAPEX.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/hamaton-digital-marketing.html" data-category="marketing">
+        <div class="card__media">
+          <img src="assets/img/hamaton-linkedin.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Hamaton USA</span>
+          <h3>Email, CRM &amp; LinkedIn Marketing</h3>
+          <p>HubSpot campaigns, event outreach, and LinkedIn content guided by analytics.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/spice-merchants.html" data-category="marketing">
+        <div class="card__media">
+          <img src="assets/img/spice-merchants.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Spice Merchants of Northville</span>
+          <h3>Spice Merchants Social Campaign</h3>
+          <p>Content and photography that grew Facebook visits by 174%.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/hamaton-sun-auto-social.html" data-category="marketing">
+        <div class="card__media">
+          <img src="assets/img/social-campaign.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Hamaton · Sun Auto Tire</span>
+          <h3>TPMS Social Campaign</h3>
+          <p>A seven-slide co-branded carousel built to drive service inquiries.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/hamaton-product-marketing.html" data-category="marketing brand">
+        <div class="card__media">
+          <img src="assets/img/product-collateral.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Hamaton</span>
+          <h3>Product Marketing Collateral</h3>
+          <p>Sell sheets, posters, and co-branded materials for a dozen+ accounts.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/hamaton.html" data-category="brand">
+        <div class="card__media">
+          <img src="assets/img/packaging.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Hamaton</span>
+          <h3>Private-Label Packaging System</h3>
+          <p>One packaging template adapted for seventeen customer brands.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/hamaton-training-videos.html" data-category="video">
+        <div class="card__media card__media--fit-white">
+          <img src="https://img.youtube.com/vi/XeuW7XzxGqc/maxresdefault.jpg" alt="" loading="lazy" />
+          <span class="card__play" aria-hidden="true">▶</span>
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Hamaton</span>
+          <h3>Product Training Video Series</h3>
+          <p>A four-part YouTube series for onboarding retail teams.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/interface-design-systems.html" data-category="digital brand">
+        <div class="card__media">
+          <img src="assets/img/app-branding.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Hamaton</span>
+          <h3>App Branding</h3>
+          <p>Distinct visual identities for several brands on one app platform.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/fox-hills.html" data-category="brand marketing">
+        <div class="card__media">
+          <img src="https://i.postimg.cc/NFH0Ycqs/IMG-5037.avif" alt="" loading="lazy" style="object-position:center 45%" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Fox Hills</span>
+          <h3>Fox Hills Golf &amp; Banquet</h3>
+          <p>Course maps, menus, event flyers, and social content for a golf venue.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/digital-experience.html" data-category="digital">
+        <div class="card__media">
+          <img src="assets/img/morgans-batch.jpg" alt="" loading="lazy" style="object-position:top" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Morgan's Batch</span>
+          <h3>Morgan's Batch Website</h3>
+          <p>A brand website designed and coded to turn visitors into orders.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/motion-reel.html" data-category="video">
+        <div class="card__media">
+          <img src="assets/img/motion-reel.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">Selected work</span>
+          <h3>Motion Graphics</h3>
+          <p>Logo reveals, branded loops, and short social animations.</p>
+        </div>
+      </a>
+      <a class="card" href="case-studies/coffee-bean.html" data-category="brand">
+        <div class="card__media">
+          <img src="https://i.postimg.cc/KYH6kSGN/7f93a4db-43e5-465f-9707-de32c6b10913-rw-600.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="card__body">
+          <span class="card__meta">College project</span>
+          <h3>Coffee Bean &amp; Coaster</h3>
+          <p>A brand identity and packaging system for a fictional coffee roaster.</p>
+        </div>
+      </a>
       </div>
-      <div style="margin-top:1.75rem">
-        <a class="btn btn--ghost" href="https://www.linkedin.com/company/hamatonusa/" target="_blank" rel="noopener noreferrer" data-magnetic="0.3">Hamaton USA on LinkedIn ↗</a>
-      </div>
-    </div>
-
-    <div class="linkedin-embeds reveal" data-lenis-prevent>
-      <div class="linkedin-embed">
-        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7528513207552987136?collapsed=1" height="670" width="504" frameborder="0" allowfullscreen title="Hamaton USA LinkedIn post: program U-Pro Hybrid NFC with a smartphone app" loading="lazy"></iframe>
-      </div>
-      <div class="linkedin-embed">
-        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7526360402117492737?collapsed=1" height="670" width="504" frameborder="0" allowfullscreen title="Hamaton USA LinkedIn post: celebrating 10 years of U.S. operations" loading="lazy"></iframe>
-      </div>
-      <div class="linkedin-embed">
-        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7511455680365580288?collapsed=1" height="670" width="504" frameborder="0" allowfullscreen title="Hamaton USA LinkedIn post: TPMS technical support" loading="lazy"></iframe>
-      </div>
-      <div class="linkedin-embed">
-        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7508169647972794368?collapsed=1" height="628" width="504" frameborder="0" allowfullscreen title="Hamaton USA LinkedIn post: heavy-duty TPMS in the field" loading="lazy"></iframe>
-      </div>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">B · Hamaton Product Marketing</h3>
-      <p class="reveal">Product flyers, sell sheets, and promo posters for the TPMS line.</p>
-    </div>
-
-    <div class="work-projects">
-      <article class="editorial reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Hamaton · Product Marketing</span>
-          <h3 class="display" style="margin-top:1rem">Flyers and posters for the product line.</h3>
-          <p>
-            Hamaton-branded sell sheets and posters — plus co-branded collateral for a dozen+
-            customers who sell the line. Product imagery, catalogs, letterheads, decks, and
-            brochures that keep every account on-brand.
-          </p>
-          <div class="role-list">
-            <span>Product Flyers</span><span>Co-branded</span><span>Catalogs</span><span>Posters</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/hamaton-product-marketing.html" data-magnetic="0.3">Open case study →</a>
-          </div>
-        </div>
-        <a class="editorial__visual contain" href="case-studies/hamaton-product-marketing.html" aria-label="Hamaton product marketing flyers">
-          <img src="https://i.postimg.cc/jdhTGXLt/3-0.png" alt="Hamaton U-Pro Hybrid 3.0 product flyer" loading="lazy" />
-        </a>
-      </article>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">C · Trade Show &amp; Promotional Campaigns</h3>
-      <p class="reveal">Booth design, banners, and the environmental graphics that make an event read at thirty feet.</p>
-    </div>
-
-    <div class="work-projects">
-      <article class="editorial editorial--reverse reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Hamaton · SEMA / AAPEX</span>
-          <h3 class="display" style="margin-top:1rem">New-product banners built for the trade-show floor.</h3>
-          <p>
-            Banner graphics designed to announce Hamaton's newest products at SEMA and AAPEX —
-            clear product hierarchy, bold messaging, and enough scale to read across the aisle.
-          </p>
-          <div class="role-list">
-            <span>Banners</span><span>Product Launch</span><span>Trade Show Graphics</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/hamaton-trade-show.html" data-magnetic="0.3">See the banners →</a>
-          </div>
-        </div>
-        <a class="editorial__visual" href="case-studies/hamaton-trade-show.html" aria-label="Hamaton trade show banner graphics">
-          <img src="https://i.postimg.cc/6Q00wDV1/IMG-9636.avif" alt="Hamaton trade show booth graphics" loading="lazy" />
-        </a>
-      </article>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">D · Social Campaigns &amp; Content Marketing</h3>
-      <p class="reveal">Strategy, content, and the photography that made it scroll-stopping.</p>
-    </div>
-
-    <div class="work-projects">
-      <article class="editorial editorial--reverse reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Sun Auto Tire · Hamaton TPMS · Social</span>
-          <h3 class="display" style="margin-top:1rem">Seven slides to turn TPMS curiosity into inquiries.</h3>
-          <p>
-            A seven-part carousel for Sun Auto Tire and their partners — each slide
-            explains one piece of TPMS so customers scrolling social walk away informed
-            and more likely to ask about service and Hamaton sensors in the shop.
-          </p>
-          <p style="margin-top:1rem; color:var(--text-dim)">
-            Built for Instagram and Facebook feeds: bite-sized education, co-branded
-            for the retail network, and designed to drive sales conversations without
-            feeling like a hard sell.
-          </p>
-          <div class="role-list">
-            <span>Social Design</span><span>Carousel</span><span>TPMS Education</span><span>Co-branded</span><span>Content Marketing</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/hamaton-sun-auto-social.html" data-magnetic="0.3">Open the campaign →</a>
-          </div>
-        </div>
-        <a class="editorial__visual contain" href="case-studies/hamaton-sun-auto-social.html" aria-label="Sun Auto Tire TPMS social campaign">
-          <img src="https://i.postimg.cc/0y0YzcRw/Social-Media-Slides-1.png" alt="What is TPMS — Sun Auto Tire social media slide" loading="lazy" />
-        </a>
-      </article>
-
-      <article class="editorial reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Spice Merchants of Northville</span>
-          <h3 class="display" style="margin-top:1rem">A social system that improved their engagement by <em>+174%</em></h3>
-          <p>
-            A full content engine — strategy, photography, recipe content, and product
-            staging — built around a clear voice. The result was a measurable lift in
-            Facebook visits and organic engagement.
-          </p>
-          <div class="role-list">
-            <span>Social Strategy</span><span>Photography</span><span>Copywriting</span><span>Meta Business Suite</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/spice-merchants.html" data-magnetic="0.3">Open the campaign →</a>
-          </div>
-        </div>
-        <a class="editorial__visual contain editorial__visual--spice" href="case-studies/spice-merchants.html" aria-label="Spice Merchants campaign">
-          <img src="https://i.postimg.cc/7LnhT4pV/d5d30647.jpg" alt="Spice Merchants product photography" loading="lazy" />
-        </a>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ MOTION & VIDEO ============ -->
-  <section id="motion" class="work-section container">
-    <div class="work-section__head">
-      <span class="eyebrow reveal">03 — Motion &amp; Video</span>
-      <h2 class="display reveal">Brand, in motion.</h2>
-      <p class="reveal" style="max-width:60ch">
-        Animated logos, branded loops, and promo edits — the moments where a static
-        identity earns the right to move.
-      </p>
-    </div>
-
-    <div class="work-projects">
-      <article class="editorial reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Sun Auto Tire · Hamaton TPMS</span>
-          <h3 class="display" style="margin-top:1rem">Waiting-room video for 400+ shops.</h3>
-          <p>
-            A sponsored TPMS spot designed for Sun Auto Tire and their partners — built to
-            loop in shop waiting rooms so customers learn what tire pressure monitoring is
-            and why it matters, in under a minute.
-          </p>
-          <p style="margin-top:1rem; color:var(--text-dim)">
-            The brief was reach at scale: one clear message, branded for Hamaton, formatted
-            for screens across a nationwide retail network — not a training walkthrough, but
-            a quick, informative intro while customers wait.
-          </p>
-          <div class="role-list">
-            <span>Motion Design</span><span>Script</span><span>Editing</span><span>Retail Display</span><span>Sponsored Spot</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/hamaton-sun-auto-tpms.html" data-magnetic="0.3">Read the case study →</a>
-          </div>
-        </div>
-        <div class="editorial__visual editorial__visual--video">
-          <div class="video-embed__frame">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/UXUeCewDsFY?si=SQW9rucOKX0hXW74" title="Sun Auto Tire Hamaton TPMS waiting room video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <p class="video-embed__meta">
-            <a href="https://www.youtube.com/watch?v=UXUeCewDsFY" target="_blank" rel="noopener noreferrer">
-              Sun Auto waiting-room spot · YouTube <span aria-hidden="true">↗</span>
-            </a>
-          </p>
-        </div>
-      </article>
-
-      <article class="editorial editorial--reverse reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Hamaton TPMS · Product Training</span>
-          <h3 class="display" style="margin-top:1rem">Training retail teams at scale.</h3>
-          <p>
-            Hamaton was onboarding a large quantity of stores that needed to learn the product
-            and how to use it. I designed the series intro, scripted each lesson, filmed on
-            location, edited in Premiere, and published a four-video playlist on YouTube so
-            customers could train on their own schedule.
-          </p>
-          <p style="margin-top:1rem; color:var(--text-dim)">
-            The goal was to replace one-off live walkthroughs with clear, repeatable training
-            that distributors and shop teams could return to whenever they onboarded new staff.
-          </p>
-          <div class="role-list">
-            <span>Intro Design</span><span>Scriptwriting</span><span>Filming</span><span>Editing</span><span>Premiere</span><span>YouTube</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/hamaton-training-videos.html" data-magnetic="0.3">Read the case study →</a>
-          </div>
-        </div>
-        <div class="editorial__visual editorial__visual--video">
-          <div class="video-embed__frame">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/XeuW7XzxGqc?si=FtaA_Yqv9UjZVZPM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <p class="video-embed__meta">
-            <a href="https://www.youtube.com/@hamatoninc" target="_blank" rel="noopener noreferrer">
-              4-video training series · @hamatoninc <span aria-hidden="true">↗</span>
-            </a>
-          </p>
-        </div>
-      </article>
-
-      <article class="editorial reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">2025 Motion Reel</span>
-          <h3 class="display" style="margin-top:1rem">Branded loops, promos, and intros.</h3>
-          <p>
-            A library of motion built for social, retail screens, and intro stings —
-            each piece designed to feel like the brand it represents, never generic.
-          </p>
-          <div class="role-list">
-            <span>After Effects</span><span>Premiere</span><span>Cel Animation</span><span>Logo Reveal</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/motion-reel.html" data-magnetic="0.3">Open motion reel →</a>
-          </div>
-        </div>
-        <a class="editorial__visual" href="case-studies/motion-reel.html" aria-label="2025 motion reel">
-          <img src="https://i.postimg.cc/SR6XFmCz/fab88d81.gif" alt="Motion graphics hero loop" loading="lazy" />
-        </a>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ DIGITAL ============ -->
-  <section id="digital" class="work-section container">
-    <div class="work-section__head">
-      <span class="eyebrow reveal">04 — Digital</span>
-      <h2 class="display reveal">Digital Experiences &amp; Web Design.</h2>
-      <p class="reveal" style="max-width:60ch">
-        Hand-coded brand sites and app visual branding — the same editorial eye,
-        whether the deliverable is a live website or a design system for engineering.
-      </p>
-    </div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">Web Design &amp; Development</h3>
-      <p class="reveal">Custom brand sites designed and coded end-to-end — from homepage story to order flow.</p>
-    </div>
-
-    <div class="work-projects">
-      <article class="editorial reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">Morgan's Batch · Web Design &amp; Code</span>
-          <h3 class="display" style="margin-top:1rem">A small-batch cookie brand, online.</h3>
-          <p>
-            Designed and coded the full site for Morgan's Batch — homepage, flavors,
-            event &amp; party orders, about, contact, and a clear path into the order form.
-            Warm, approachable UI built to convert neighbors into customers.
-          </p>
-          <div class="role-list">
-            <span>UI Design</span><span>Frontend</span><span>Brand Site</span><span>Responsive</span>
-          </div>
-          <div style="margin-top:1.75rem; display:flex; flex-wrap:wrap; gap:0.75rem">
-            <a class="btn btn--ghost" href="case-studies/digital-experience.html" data-magnetic="0.3">Read the case study →</a>
-            <a class="btn btn--ghost" href="https://staging.d1a9y3adrkwl74.amplifyapp.com/index.html" target="_blank" rel="noopener noreferrer" data-magnetic="0.3">View live site ↗</a>
-          </div>
-        </div>
-        <a class="editorial__visual" href="case-studies/digital-experience.html" aria-label="Morgan's Batch website case study">
-          <img src="https://i.postimg.cc/gjPcRqFM/IMG-1385.jpg" alt="Morgan's Batch cookie box — website hero imagery" loading="lazy" />
-        </a>
-      </article>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="work-subhead">
-      <h3 class="reveal">App Branding &amp; Visual Design</h3>
-      <p class="reveal">Visual branding for mobile apps — backgrounds, color schemes, and skins across product lines. Design only; apps built by engineering.</p>
-    </div>
-
-    <div class="work-projects">
-      <article class="editorial editorial--reverse reveal">
-        <div class="editorial__text">
-          <span class="eyebrow">App Branding · Visual Design</span>
-          <h3 class="display" style="margin-top:1rem">Branded the apps — color, backgrounds, and identity.</h3>
-          <p>
-            Designed how each app looks and feels on screen: dark-mode backgrounds, primary
-            and accent palettes, logo treatment, and branded chrome — so Gorilla, Hamaton,
-            and related lines each read as their own product on the same platform. I did not
-            code the applications; development was handled separately.
-          </p>
-          <div class="role-list">
-            <span>Color Systems</span><span>Backgrounds</span><span>Brand Skins</span><span>Visual Mockups</span>
-          </div>
-          <div style="margin-top:1.75rem">
-            <a class="btn btn--ghost" href="case-studies/interface-design-systems.html" data-magnetic="0.3">Open case study →</a>
-          </div>
-        </div>
-        <a class="editorial__visual contain" href="case-studies/interface-design-systems.html" aria-label="App branding and visual design">
-          <img src="https://i.postimg.cc/4NqWJKnN/Apps.png" alt="Branded app visual design — color and background systems" loading="lazy" />
-        </a>
-      </article>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer class="footer">
     <div class="container">
       <div class="footer__cta">
-        <h2 class="display reveal">
-          Like what you see? <em>Let's build something.</em>
-        </h2>
-        <div class="reveal">
-          <a href="contact.html" class="btn" data-magnetic="0.3">Start a Project <span class="arrow">→</span></a>
+        <div>
+          <h2>Let's work <em>together.</em></h2>
+          <p>Open to marketing and design roles and freelance projects.</p>
         </div>
+        <a class="btn" href="mailto:raymondjkennyiii@gmail.com">Email me <span aria-hidden="true">→</span></a>
       </div>
       <div class="footer__bottom">
-        <span>© 2025 Raymond Kenny</span>
-        <ul class="footer__socials" style="list-style:none">
+        <span>© 2026 Raymond Kenny</span>
+        <ul class="footer__links">
           <li><a href="mailto:raymondjkennyiii@gmail.com">Email</a></li>
           <li><a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://raysdesigns.github.io" target="_blank" rel="noopener">Archive ↗</a></li>
+          <li><a href="resume.html">Resume</a></li>
         </ul>
-        <span>Detroit, MI · Working worldwide</span>
+        <span>Metro Detroit, MI</span>
       </div>
     </div>
   </footer>

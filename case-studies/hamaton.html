@@ -3,338 +3,236 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hamaton — Case Study · Raymond Kenny</title>
-  <meta name="description" content="A scalable, customer-branded packaging system designed for Hamaton — one structure, many brands." />
-
+  <title>Private-Label Packaging System — Raymond Kenny</title>
+  <meta name="description" content="One packaging template adapted for seventeen customer brands." />
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/main.css" />
-
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="nav">
-    <a class="nav__brand" href="../index.html"><span class="dot"></span>Raymond Kenny</a>
-    <ul class="nav__links">
-      <li><a href="../index.html">Home</a></li>
-      <li><a href="../work.html">Work</a></li>
-      <li><a href="../about.html">About</a></li>
-      <li><a href="../resume.html">Resume</a></li>
-      <li><a href="../contact.html">Contact</a></li>
-    </ul>
-    <button class="nav__toggle" aria-label="Open menu"><span></span><span></span></button>
-  </nav>
-  <div class="menu">
-    <a href="../index.html">Home</a>
-    <a href="../work.html">Work</a>
-    <a href="../about.html">About</a>
-    <a href="../resume.html">Resume</a>
-    <a href="../contact.html">Contact</a>
-  </div>
-
-  <!-- HERO -->
-  <header class="case-hero">
-    <div class="case-hero__bg">
-      <img src="https://i.postimg.cc/WtR0PV3K/grid.png" alt="Hamaton packaging hero" />
-    </div>
-    <div class="container">
-      <div class="case-hero__meta reveal">
-        <span>Packaging · System</span>
-        <span>Customer-Branded Templates</span>
-        <span>2023 — Present</span>
-        <span>Hamaton</span>
+  <header class="nav">
+    <nav class="container nav__inner" aria-label="Main">
+      <a class="nav__brand" href="../index.html">Raymond Kenny</a>
+      <ul class="nav__links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../work.html" aria-current="page">Work</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../resume.html">Resume</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <button type="button" class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </nav>
+    <div class="menu" id="mobile-menu" hidden>
+      <div class="container">
+        <a href="../index.html">Home</a>
+        <a href="../work.html" aria-current="page">Work</a>
+        <a href="../about.html">About</a>
+        <a href="../resume.html">Resume</a>
+        <a href="../contact.html">Contact</a>
       </div>
-      <h1 class="display reveal" style="margin-bottom:1.5rem">
-        Hamaton —<br>one <em>box,</em> many brands.
-      </h1>
-      <p class="lead reveal">
-        A scalable customer-branded packaging system designed so any after market or retail
-        partner can take the lead — without breaking Hamaton's product hierarchy.
-      </p>
     </div>
   </header>
 
-  <!-- OVERVIEW -->
-  <section class="container">
-    <div class="case-overview">
-      <div>
-        <span class="eyebrow reveal">Overview</span>
-        <h2 class="display reveal" style="margin-top:1rem">Templates that respect both brands.</h2>
+  <main id="main">
+<section class="container page-head case-head">
+      <a class="back-link" href="../work.html">← All work</a>
+      <span class="eyebrow">Packaging · Brand systems</span>
+      <h1>Private-Label Packaging System</h1>
+      <p class="lead">A packaging system that lets each partner’s brand lead while keeping Hamaton’s product information consistent.</p>
+      <dl class="details">
+        <div><dt>Client</dt><dd>Hamaton</dd></div>
+        <div><dt>Role</dt><dd>Packaging design and system lead</dd></div>
+        <div><dt>Scope</dt><dd>17 brand variations</dd></div>
+        <div><dt>Year</dt><dd>2025 — Present</dd></div>
+      </dl>
+    </section>
+    <section class="container section section--tight">
+      <div class="summary">
+        <div><h2>Challenge</h2><p>Every partner wanted packaging that felt like their brand, but specs, certifications, and barcodes had to stay consistent.</p></div>
+        <div><h2>Approach</h2><p>I created a template with fixed zones for product information and flexible areas for each partner’s branding.</p></div>
+        <div><h2>Outcome</h2><p>One system now covers seventeen sensor box variations, along with service kits and supporting print.</p></div>
       </div>
-      <div>
-        <p class="lead reveal">
-          Hamaton manufactures tire-valve programs for dozens of partners. Every
-          partner wanted the box to feel like <em>their</em> brand — but the
-          callouts, certifications, and product hierarchy had to stay consistent
-          on the shelf and in the warehouse.
-        </p>
-        <p class="reveal" style="margin-top:1rem">
-          The result is a packaging framework: fixed utility zones for what already
-          had to live on every box — including existing part numbers and barcodes —
-          paired with flexible brand slots any customer could drop into.
-        </p>
-      </div>
-    </div>
-
-    <div class="case-details">
-      <div class="reveal"><h4>Client</h4><p>Hamaton</p></div>
-      <div class="reveal"><h4>Role</h4><p>Packaging Designer · System Lead</p></div>
-      <div class="reveal"><h4>Discipline</h4><p>Packaging · Templating · Print</p></div>
-      <div class="reveal"><h4>Year</h4><p>2023 — Present</p></div>
-    </div>
-  </section>
-
-  <!-- ROLE -->
-  <section class="container">
-    <div class="section-head">
-      <div class="meta reveal">
-        <span class="eyebrow">Role</span>
-        <h2 class="display">What I shipped.</h2>
-      </div>
-      <p class="reveal">A complete packaging program — plus the auxiliary print that lives around it.</p>
-    </div>
-    <div class="tag-row reveal">
-      <span>Packaging Template</span>
-      <span>SKU Variants</span>
-      <span>Customer Brand Skins</span>
-      <span>Stickers</span>
-      <span>Magnets</span>
-      <span>Labels</span>
-      <span>Catalog</span>
-    </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section class="container">
-    <div class="section-head">
-      <div class="meta reveal">
-        <span class="eyebrow">Process</span>
-        <h2 class="display">Build the grid first.</h2>
-      </div>
-      <p class="reveal">
-        Before customer brands went on the box, the structural grid came first —
-        a blank dieline, then locked content zones so partner skins could swap
-        cleanly.
-      </p>
-    </div>
-
-  
-
-    <div class="kit-stack kit-stack--process reveal" data-kit-stack>
-      <div class="kit-stack__stage">
-        <figure class="kit-stack__item is-active">
-          <img src="https://i.postimg.cc/y63Y4KY7/Meyers-Packaging-Mock-copy-2.png" alt="Blank packaging dieline — cut and fold structure" loading="lazy" />
-        </figure>
-        <figure class="kit-stack__item">
-          <img src="https://i.postimg.cc/jqnd0Tds/Meyers-Packaging-Mock-copy-3.png" alt="Packaging grid template with content zones for logo, specs, part number, barcode, and product info" loading="lazy" />
-        </figure>
-        <figure class="kit-stack__item">
-          <img src="https://i.postimg.cc/bYSNcPNy/Meyers-Packaging-Mock-copy.png" alt="Finished customer-branded packaging mock on the structural grid" loading="lazy" />
-        </figure>
-      </div>
-      <div class="kit-stack__controls">
-        <button type="button" class="flyer-deck__btn" data-kit-prev aria-label="Previous process view">←</button>
-        <span class="flyer-deck__count" data-kit-count>1 / 3</span>
-        <button type="button" class="flyer-deck__btn" data-kit-next aria-label="Next process view">→</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- SYSTEM SHELF -->
-  <section class="container">
-    <div class="section-head">
-      <div class="meta reveal">
-        <span class="eyebrow">The system</span>
-        <h2 class="display">Same box. Different brand. Same hierarchy.</h2>
-      </div>
-      <p class="reveal">Customer-branded packaging across TPMS sensors and service kit programs — one structural system, multiple product lines on shelf.</p>
-    </div>
-
-    <div class="packaging-split reveal">
-      <span class="eyebrow">TPMS sensors</span>
-      <h3 class="display" style="margin-top:1rem">U-Pro sensor boxes.</h3>
-      <p style="margin-top:1rem">One template, seventeen brand skins — built for active accounts and prospects exploring the line.</p>
-    </div>
-
-    <div class="box-carousel box-carousel--sensors reveal" data-box-carousel>
-      <div class="box-carousel__stage" data-box-stage>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/13VRb68g/Genx.png" alt="U-Pro TPMS sensor packaging — Genx" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/FsBsPGHJ/Genx-BT.png" alt="U-Pro TPMS sensor packaging — Genx BT" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/wjRxnJ1D/Gorilla-Mock.png" alt="U-Pro TPMS sensor packaging — Gorilla" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/x1NjBHXH/HD-Truck.png" alt="U-Pro TPMS sensor packaging — HD Truck" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/Hk8WF5r2/JTECH.png" alt="U-Pro TPMS sensor packaging — JTECH" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/13VRb687/K-M-Mock.png" alt="U-Pro TPMS sensor packaging — K-M" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/L8g4GfJC/KEKs.png" alt="U-Pro TPMS sensor packaging — KEKs" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/zfmDNBhF/Max.png" alt="U-Pro TPMS sensor packaging — Max" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/k5rMC4S1/Meyer.png" alt="U-Pro TPMS sensor packaging — Meyer" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/ZqkYmRNs/myers.png" alt="U-Pro TPMS sensor packaging — Myers" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/tg0RbT6c/Napa-Packaging-1-Front.png" alt="U-Pro TPMS sensor packaging — Napa" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/DzVfhZGM/National.png" alt="U-Pro TPMS sensor packaging — National" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/9f3X2MTj/Permaseal.png" alt="U-Pro TPMS sensor packaging — Permaseal" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/ZqkYmR3b/Premier-Performance.png" alt="U-Pro TPMS sensor packaging — Premier Performance" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/xdrjQCHj/Run-Tech-Packaging-Mock.png" alt="U-Pro TPMS sensor packaging — Run Tech" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/YSc279gq/Tech-Mock.png" alt="U-Pro TPMS sensor packaging — Tech" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/k5xJgmFP/tri.png" alt="U-Pro TPMS sensor packaging — Tri" loading="lazy" />
-        </figure>
-      </div>
-      <div class="box-carousel__controls">
-        <button type="button" class="flyer-deck__btn" data-box-prev aria-label="Previous sensor box">←</button>
-        <span class="flyer-deck__count" data-box-count>1 / 17</span>
-        <button type="button" class="flyer-deck__btn" data-box-next aria-label="Next sensor box">→</button>
-      </div>
-    </div>
-
-    <div class="packaging-split reveal">
-      <span class="eyebrow">Service kits</span>
-      <h3 class="display" style="margin-top:1rem">Replacement parts packaging.</h3>
-      <p style="margin-top:1rem">Starter kits and service kit cartons — outer boxes, interior organizers, and the layouts shops reorder from.</p>
-    </div>
-
-    <div class="kit-stack reveal" data-kit-stack>
-      <div class="kit-stack__stage">
-        <figure class="kit-stack__item is-active">
-          <img src="https://i.postimg.cc/5yjzv1L9/Myers-Service-Kit-Packaging.png" alt="Myers service kit outer box packaging" loading="lazy" />
-        </figure>
-        <figure class="kit-stack__item">
-          <img src="https://i.postimg.cc/jqkPTwYr/Myers-Starter-Kit-Outside.png" alt="Myers TPMS starter kit — closed" loading="lazy" />
-        </figure>
-        <figure class="kit-stack__item">
-          <img src="https://i.postimg.cc/ZKB35bJ9/Myers-Starter-Kit-Inside.png" alt="Myers TPMS starter kit — open interior" loading="lazy" />
-        </figure>
-        <figure class="kit-stack__item kit-stack__item--short">
-          <img src="https://i.postimg.cc/MK7fh1m7/Service-Kit-Box-Mock-Up.png" alt="Service kit individual box mockup" loading="lazy" />
-        </figure>
-      </div>
-      <div class="kit-stack__controls">
-        <button type="button" class="flyer-deck__btn" data-kit-prev aria-label="Previous packaging view">←</button>
-        <span class="flyer-deck__count" data-kit-count>1 / 4</span>
-        <button type="button" class="flyer-deck__btn" data-kit-next aria-label="Next packaging view">→</button>
-      </div>
-    </div>
-
-    <div class="packaging-split reveal">
-      <span class="eyebrow">TPMS tools</span>
-      <h3 class="display" style="margin-top:1rem">Diagnostic tools.</h3>
-      <p style="margin-top:1rem">Handheld TPMS tools designed under the same brand system.</p>
-    </div>
-
-    <div class="box-carousel box-carousel--tools reveal" data-box-carousel>
-      <div class="box-carousel__stage" data-box-stage>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/J0F94dR8/Gen47.png" alt="Gen-X G47 TPMS diagnostic tool" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/28YtTmMf/Permaseal-PS1-option-1.png" alt="Permaseal PS1 TPMS diagnostic tool" loading="lazy" />
-        </figure>
-        <figure class="box-carousel__item">
-          <img src="https://i.postimg.cc/mrFWz4tv/JT47.png" alt="JT47 TPMS diagnostic tool" loading="lazy" />
-        </figure>
-      </div>
-      <div class="box-carousel__controls">
-        <button type="button" class="flyer-deck__btn" data-box-prev aria-label="Previous tool">←</button>
-        <span class="flyer-deck__count" data-box-count>1 / 3</span>
-        <button type="button" class="flyer-deck__btn" data-box-next aria-label="Next tool">→</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- RELATED -->
-  <section class="container">
-    <div class="section-head">
-      <div class="meta reveal">
-        <span class="eyebrow">Keep exploring</span>
-        <h2 class="display">Related projects.</h2>
-      </div>
-      <p class="reveal">More packaging and brand systems.</p>
-    </div>
-
-    <div class="related">
-      <a class="project-card reveal" href="coffee-bean.html" data-tilt>
-        <span class="project-card__tag">Packaging</span>
-        <div class="project-card__media">
-          <img src="https://i.postimg.cc/fRBnsS11/8b5cc596-817e-465e-b3d3-e4a47fddb6b3-rw-600.jpg" alt="Coffee Bean logo system" loading="lazy" />
+    </section>
+    <section class="container section" data-scroller>
+      <div class="section-head">
+        <div>
+          <h2>U-Pro sensor boxes</h2>
+          <p>One template, seventeen brand variations.</p>
         </div>
-        <div class="project-card__body">
-          <div><h3 class="title">Coffee Bean &amp; Coaster</h3><div class="meta"><span>Brand · College</span></div></div>
-          <span class="project-card__cta" aria-hidden="true">→</span>
+        <div class="scroller__controls">
+          <button type="button" class="icon-btn" data-prev aria-label="Scroll left">←</button>
+          <button type="button" class="icon-btn" data-next aria-label="Scroll right">→</button>
         </div>
-      </a>
-      <a class="project-card reveal" href="fox-hills.html" data-tilt>
-        <span class="project-card__tag">Brand</span>
-        <div class="project-card__media">
-          <img src="https://i.postimg.cc/kMQZYgpw/IMG-1451.jpg" alt="Fox Hills Golf brand system" loading="lazy" />
+      </div>
+      <div class="scroller gallery--fit" style="--ratio:3 / 4;--pad:0">
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Genx"><img src="https://i.postimg.cc/13VRb68g/Genx.png" alt="U-Pro sensor packaging for Genx" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Genx</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Genx BT"><img src="https://i.postimg.cc/FsBsPGHJ/Genx-BT.png" alt="U-Pro sensor packaging for Genx BT" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Genx BT</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Gorilla"><img src="https://i.postimg.cc/wjRxnJ1D/Gorilla-Mock.png" alt="U-Pro sensor packaging for Gorilla" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Gorilla</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for HD Truck"><img src="https://i.postimg.cc/x1NjBHXH/HD-Truck.png" alt="U-Pro sensor packaging for HD Truck" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>HD Truck</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for JTECH"><img src="https://i.postimg.cc/Hk8WF5r2/JTECH.png" alt="U-Pro sensor packaging for JTECH" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>JTECH</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for K-M"><img src="https://i.postimg.cc/13VRb687/K-M-Mock.png" alt="U-Pro sensor packaging for K-M" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>K-M</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for KEKs"><img src="https://i.postimg.cc/L8g4GfJC/KEKs.png" alt="U-Pro sensor packaging for KEKs" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>KEKs</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Max"><img src="https://i.postimg.cc/zfmDNBhF/Max.png" alt="U-Pro sensor packaging for Max" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Max</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Meyer"><img src="https://i.postimg.cc/k5rMC4S1/Meyer.png" alt="U-Pro sensor packaging for Meyer" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Meyer</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Myers"><img src="https://i.postimg.cc/ZqkYmRNs/myers.png" alt="U-Pro sensor packaging for Myers" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Myers</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Napa"><img src="https://i.postimg.cc/tg0RbT6c/Napa-Packaging-1-Front.png" alt="U-Pro sensor packaging for Napa" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Napa</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for National"><img src="https://i.postimg.cc/DzVfhZGM/National.png" alt="U-Pro sensor packaging for National" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>National</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Permaseal"><img src="https://i.postimg.cc/9f3X2MTj/Permaseal.png" alt="U-Pro sensor packaging for Permaseal" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Permaseal</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Premier Performance"><img src="https://i.postimg.cc/ZqkYmR3b/Premier-Performance.png" alt="U-Pro sensor packaging for Premier Performance" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Premier Performance</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Run Tech"><img src="https://i.postimg.cc/xdrjQCHj/Run-Tech-Packaging-Mock.png" alt="U-Pro sensor packaging for Run Tech" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Run Tech</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Tech"><img src="https://i.postimg.cc/YSc279gq/Tech-Mock.png" alt="U-Pro sensor packaging for Tech" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Tech</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: U-Pro sensor packaging for Tri"><img src="https://i.postimg.cc/k5xJgmFP/tri.png" alt="U-Pro sensor packaging for Tri" loading="lazy" style="--zoom:1.550;--tx:-4.0%;--ty:-0.5%" /></button>
+          <figcaption>Tri</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-head">
+        <div>
+          <h2>From dieline to finished box</h2>
         </div>
-        <div class="project-card__body">
-          <div><h3 class="title">Fox Hills</h3><div class="meta"><span>Hospitality</span></div></div>
-          <span class="project-card__cta" aria-hidden="true">→</span>
+      </div>
+      <div class="gallery gallery--fit" style="--cols:3;--cols-sm:1;--ratio:4 / 3;--pad:0">
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Blank packaging dieline"><img src="https://i.postimg.cc/y63Y4KY7/Meyers-Packaging-Mock-copy-2.png" alt="Blank packaging dieline" loading="lazy" style="--zoom:1.126;--tx:0.5%;--ty:0.0%" /></button>
+          <figcaption>Dieline</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Packaging template with content zones"><img src="https://i.postimg.cc/jqnd0Tds/Meyers-Packaging-Mock-copy-3.png" alt="Packaging template with content zones" loading="lazy" style="--zoom:1.126;--tx:0.5%;--ty:0.0%" /></button>
+          <figcaption>Content zones</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Finished customer-branded packaging layout"><img src="https://i.postimg.cc/bYSNcPNy/Meyers-Packaging-Mock-copy.png" alt="Finished customer-branded packaging layout" loading="lazy" style="--zoom:1.126;--tx:0.7%;--ty:0.0%" /></button>
+          <figcaption>Finished layout</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-head">
+        <div>
+          <h2>Service kits</h2>
+          <p>Starter kits and replacement-part cartons.</p>
         </div>
-      </a>
-      <a class="project-card reveal" href="hamaton-product-marketing.html" data-tilt>
-        <span class="project-card__tag">Product Marketing</span>
-        <div class="project-card__media">
-          <img src="https://i.postimg.cc/jdhTGXLt/3-0.png" alt="Hamaton product flyer" loading="lazy" />
+      </div>
+      <div class="gallery gallery--fit" style="--cols:4;--cols-sm:2;--ratio:1 / 1;--pad:0">
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Myers service kit outer box"><img src="https://i.postimg.cc/5yjzv1L9/Myers-Service-Kit-Packaging.png" alt="Myers service kit outer box" loading="lazy" style="--zoom:0.948;--tx:-2.5%;--ty:-0.7%" /></button>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Myers TPMS starter kit, closed"><img src="https://i.postimg.cc/jqkPTwYr/Myers-Starter-Kit-Outside.png" alt="Myers TPMS starter kit, closed" loading="lazy" style="--zoom:1.275;--tx:1.4%;--ty:-11.4%" /></button>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Myers TPMS starter kit, open"><img src="https://i.postimg.cc/ZKB35bJ9/Myers-Starter-Kit-Inside.png" alt="Myers TPMS starter kit, open" loading="lazy" style="--zoom:1.736;--tx:-1.6%;--ty:2.0%" /></button>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Service kit individual box"><img src="https://i.postimg.cc/MK7fh1m7/Service-Kit-Box-Mock-Up.png" alt="Service kit individual box" loading="lazy" style="--zoom:1.124;--tx:-1.7%;--ty:-3.9%" /></button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-head">
+        <div>
+          <h2>Diagnostic tools</h2>
+          <p>Handheld tools branded within the same system.</p>
         </div>
-        <div class="project-card__body">
-          <div><h3 class="title">Flyers &amp; Posters</h3><div class="meta"><span>Collateral</span></div></div>
-          <span class="project-card__cta" aria-hidden="true">→</span>
-        </div>
+      </div>
+      <div class="gallery gallery--fit" style="--cols:3;--cols-sm:3;--ratio:3 / 4;--pad:0">
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Gen-X G47 TPMS diagnostic tool"><img src="https://i.postimg.cc/J0F94dR8/Gen47.png" alt="Gen-X G47 TPMS diagnostic tool" loading="lazy" style="--zoom:1.202;--tx:0.0%;--ty:-0.8%" /></button>
+          <figcaption>Gen-X G47</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Permaseal PS1 TPMS diagnostic tool"><img src="https://i.postimg.cc/28YtTmMf/Permaseal-PS1-option-1.png" alt="Permaseal PS1 TPMS diagnostic tool" loading="lazy" style="--zoom:1.202;--tx:0.0%;--ty:-0.8%" /></button>
+          <figcaption>Permaseal PS1</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: JT47 TPMS diagnostic tool"><img src="https://i.postimg.cc/mrFWz4tv/JT47.png" alt="JT47 TPMS diagnostic tool" loading="lazy" style="--zoom:1.202;--tx:-0.1%;--ty:-0.8%" /></button>
+          <figcaption>JT47</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="container section section--tight">
+      <a class="next-project" href="hamaton-training-videos.html">
+        <div><span>Next project</span><strong>Product Training Video Series</strong></div>
+        <strong aria-hidden="true">→</strong>
       </a>
     </div>
-  </section>
+  </main>
 
   <footer class="footer">
     <div class="container">
       <div class="footer__cta">
-        <h2 class="display reveal">Need a <em>scalable</em> packaging system?</h2>
-        <div class="reveal">
-          <a href="../contact.html" class="btn" data-magnetic="0.3">Start a Project <span class="arrow">→</span></a>
+        <div>
+          <h2>Let's work <em>together.</em></h2>
+          <p>Open to marketing and design roles and freelance projects.</p>
         </div>
+        <a class="btn" href="mailto:raymondjkennyiii@gmail.com">Email me <span aria-hidden="true">→</span></a>
       </div>
       <div class="footer__bottom">
-        <span>© 2025 Raymond Kenny</span>
-        <ul class="footer__socials" style="list-style:none">
+        <span>© 2026 Raymond Kenny</span>
+        <ul class="footer__links">
           <li><a href="mailto:raymondjkennyiii@gmail.com">Email</a></li>
           <li><a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="../resume.html">Resume</a></li>
         </ul>
-        <span>Detroit, MI · Working worldwide</span>
+        <span>Metro Detroit, MI</span>
       </div>
     </div>
   </footer>

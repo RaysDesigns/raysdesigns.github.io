@@ -3,203 +3,120 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>App Branding &amp; Visual Design — Case Study · Raymond Kenny</title>
-  <meta name="description" content="Visual branding for mobile apps — color schemes, backgrounds, and branded skins across product lines. Design only, not development." />
-
+  <title>App Branding — Raymond Kenny</title>
+  <meta name="description" content="Distinct visual identities for several brands on one app platform." />
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/main.css" />
-
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="nav">
-    <a class="nav__brand" href="../index.html"><span class="dot"></span>Raymond Kenny</a>
-    <ul class="nav__links">
-      <li><a href="../index.html">Home</a></li>
-      <li><a href="../work.html">Work</a></li>
-      <li><a href="../about.html">About</a></li>
-      <li><a href="../resume.html">Resume</a></li>
-      <li><a href="../contact.html">Contact</a></li>
-    </ul>
-    <button class="nav__toggle" aria-label="Open menu"><span></span><span></span></button>
-  </nav>
-  <div class="menu">
-    <a href="../index.html">Home</a>
-    <a href="../work.html">Work</a>
-    <a href="../about.html">About</a>
-    <a href="../resume.html">Resume</a>
-    <a href="../contact.html">Contact</a>
-  </div>
-
-  <header class="case-hero">
-    <div class="case-hero__bg">
-      <img src="https://i.postimg.cc/4NqWJKnN/Apps.png" alt="Branded app visual design — color and background systems" />
-    </div>
-    <div class="container">
-      <div class="case-hero__meta reveal">
-        <span>Digital · App Branding</span>
-        <span>Visual Design</span>
-        <span>2024 — 2025</span>
-        <span>Color &amp; Background Systems</span>
+  <header class="nav">
+    <nav class="container nav__inner" aria-label="Main">
+      <a class="nav__brand" href="../index.html">Raymond Kenny</a>
+      <ul class="nav__links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../work.html" aria-current="page">Work</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../resume.html">Resume</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <button type="button" class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </nav>
+    <div class="menu" id="mobile-menu" hidden>
+      <div class="container">
+        <a href="../index.html">Home</a>
+        <a href="../work.html" aria-current="page">Work</a>
+        <a href="../about.html">About</a>
+        <a href="../resume.html">Resume</a>
+        <a href="../contact.html">Contact</a>
       </div>
-      <h1 class="display reveal" style="margin-bottom:1.5rem">
-        App Branding &amp; Visual Design —<br>one app shell, <em>many brands.</em>
-      </h1>
-      <p class="lead reveal">
-        Designed the visual branding for mobile apps — backgrounds, color schemes, accents,
-        and branded skins — so each product line reads distinctly without reworking the
-        underlying app (development handled separately).
-      </p>
     </div>
   </header>
 
-  <section class="container">
-    <div class="case-overview">
-      <div>
-        <span class="eyebrow reveal">Overview</span>
-        <h2 class="display reveal" style="margin-top:1rem">Not three apps — one shell, three brand voices.</h2>
+  <main id="main">
+<section class="container page-head case-head">
+      <a class="back-link" href="../work.html">← All work</a>
+      <span class="eyebrow">Digital · Brand identity</span>
+      <h1>App Branding</h1>
+      <p class="lead">Visual identities that make each brand feel distinct on a shared mobile app platform.</p>
+      <dl class="details">
+        <div><dt>Client</dt><dd>Hamaton and partner brands</dd></div>
+        <div><dt>Role</dt><dd>Visual design</dd></div>
+        <div><dt>Deliverable</dt><dd>Brand skins and mockups</dd></div>
+        <div><dt>Year</dt><dd>2025</dd></div>
+      </dl>
+    </section>
+    <section class="container section section--tight">
+      <div class="summary">
+        <div><h2>Challenge</h2><p>Several product lines shared one app and needed to read as their own brands.</p></div>
+        <div><h2>Approach</h2><p>I designed the color palettes, backgrounds, accents, and logo treatments for each version. Engineering handled development.</p></div>
+        <div><h2>Outcome</h2><p>Each brand has its own look, ready for review and handoff to the development team.</p></div>
       </div>
-      <div>
-        <p class="lead reveal">
-          The apps share the same product structure built by engineering; my work sits on
-          the visual layer — background treatments, primary and accent palettes, logo
-          placement, and UI chrome — so Gorilla, Hamaton, and related lines each feel like
-          their own product while staying on the same platform.
-        </p>
-        <p class="reveal" style="margin-top:1rem">
-          This case study documents branding and visual design only: how color and
-          atmosphere carry identity, how backgrounds stay readable across dark modes, and
-          how multiple skins can be reviewed side by side before handoff to development.
-        </p>
+    </section>
+    <section class="container section">
+      <div class="section-head">
+        <div>
+          <h2>Brand variations</h2>
+        </div>
       </div>
-    </div>
-
-    <div class="case-details">
-      <div class="reveal"><h4>Discipline</h4><p>App Branding · Visual Design</p></div>
-      <div class="reveal"><h4>Role</h4><p>Visual Design · Brand Identity</p></div>
-      <div class="reveal"><h4>Output</h4><p>Color Systems · Backgrounds · Brand Skins</p></div>
-      <div class="reveal"><h4>Year</h4><p>2024 — 2025</p></div>
-    </div>
-  </section>
-
-  <section class="container">
-    <div class="case-fullbleed case-fullbleed--interface-hero reveal">
-      <img src="https://i.postimg.cc/4NqWJKnN/Apps.png" alt="Branded app color and background systems" />
-    </div>
-  </section>
-
-  <section class="container">
-    <div class="section-head">
-      <div class="meta reveal">
-        <span class="eyebrow">Role &amp; deliverables</span>
-        <h2 class="display">What I designed for the apps.</h2>
+      <div class="gallery gallery--fit gallery--bare gallery--single" style="--cols:1;--cols-sm:1;--ratio:996 / 588;--pad:0">
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Branded app variations side by side"><img src="../assets/img/app-variations.png" alt="Branded app variations side by side" loading="lazy" /></button>
+        </figure>
       </div>
-      <p class="reveal">Visual branding deliverables — not app development or engineering.</p>
-    </div>
-    <div class="tag-row reveal">
-      <span>Color palettes</span>
-      <span>Background systems</span>
-      <span>Accent &amp; highlight colors</span>
-      <span>Logo integration</span>
-      <span>Brand skin library</span>
-      <span>UI chrome &amp; surfaces</span>
-      <span>Screen mockups</span>
-    </div>
-  </section>
+    </section>
 
-  <section class="container">
-    <div class="section-head">
-      <div class="meta reveal">
-        <span class="eyebrow">Scalable branding</span>
-        <h2 class="display">Same bones. Different voice.</h2>
+    <section class="container section">
+      <div class="section-head">
+        <div>
+          <h2>Gorilla app screens</h2>
+        </div>
       </div>
-      <p class="reveal">
-        Each brand variation is built through color, background texture, and accent
-        choices — the same app flows underneath, but Gorilla reads blue and technical while
-        sister brands pick up their own palettes and atmosphere.
-      </p>
-    </div>
-
-    <div class="app-faces-row">
-      <figure class="app-faces-row__item reveal">
-        <img src="https://i.postimg.cc/TwN8dRzf/5-)-Gorilla-App-Vehicle-Selection-Landing-Page.png" alt="Gorilla App — vehicle selection" loading="lazy" />
-      </figure>
-      <figure class="app-faces-row__item reveal">
-        <img src="https://i.postimg.cc/G2g0LcWC/6-)-Gorilla-App-Configure-Sensor-Landing-Page.png" alt="Gorilla App — configure sensor" loading="lazy" />
-      </figure>
-      <figure class="app-faces-row__item reveal">
-        <img src="https://i.postimg.cc/WzdBtBV2/7-)-Gorilla-App-Scan-Sensor-Landing-Page.png" alt="Gorilla App — scan sensor" loading="lazy" />
-      </figure>
-      <figure class="app-faces-row__item reveal">
-        <img src="https://i.postimg.cc/C5R3d30K/8-)-Gorilla-App-Scan-Complete-Landing-Page.png" alt="Gorilla App — scan complete" loading="lazy" />
-      </figure>
-    </div>
-  </section>
-
-  <section class="container">
-    <div class="section-head">
-      <div class="meta reveal">
-        <span class="eyebrow">Keep exploring</span>
-        <h2 class="display">Related projects.</h2>
+      <div class="gallery gallery--fit gallery--bare" style="--cols:4;--cols-sm:2;--ratio:390 / 800;--pad:0">
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Gorilla app vehicle selection"><img src="https://i.postimg.cc/TwN8dRzf/5-)-Gorilla-App-Vehicle-Selection-Landing-Page.png" alt="Gorilla app vehicle selection" loading="lazy" /></button>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Gorilla app configure sensor"><img src="https://i.postimg.cc/G2g0LcWC/6-)-Gorilla-App-Configure-Sensor-Landing-Page.png" alt="Gorilla app configure sensor" loading="lazy" /></button>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Gorilla app scan sensor"><img src="https://i.postimg.cc/WzdBtBV2/7-)-Gorilla-App-Scan-Sensor-Landing-Page.png" alt="Gorilla app scan sensor" loading="lazy" /></button>
+        </figure>
+        <figure>
+          <button type="button" class="gallery__frame" aria-label="Enlarge image: Gorilla app scan complete"><img src="https://i.postimg.cc/C5R3d30K/8-)-Gorilla-App-Scan-Complete-Landing-Page.png" alt="Gorilla app scan complete" loading="lazy" /></button>
+        </figure>
       </div>
-      <p class="reveal">Digital builds and brand systems alongside this work.</p>
-    </div>
+    </section>
 
-    <div class="related">
-      <a class="project-card reveal" href="digital-experience.html" data-tilt>
-        <span class="project-card__tag">Digital</span>
-        <div class="project-card__media">
-          <img src="https://i.postimg.cc/gjPcRqFM/IMG-1385.jpg" alt="Morgan's Batch website" loading="lazy" />
-        </div>
-        <div class="project-card__body">
-          <div><h3 class="title">Morgan's Batch</h3><div class="meta"><span>Web Design &amp; Code</span></div></div>
-          <span class="project-card__cta" aria-hidden="true">→</span>
-        </div>
-      </a>
-      <a class="project-card reveal" href="hamaton.html" data-tilt>
-        <span class="project-card__tag">Packaging</span>
-        <div class="project-card__media">
-          <img src="https://i.postimg.cc/WtR0PV3K/grid.png" alt="Hamaton packaging system" loading="lazy" />
-        </div>
-        <div class="project-card__body">
-          <div><h3 class="title">One Box, Many Brands</h3><div class="meta"><span>Packaging</span></div></div>
-          <span class="project-card__cta" aria-hidden="true">→</span>
-        </div>
-      </a>
-      <a class="project-card reveal" href="motion-reel.html" data-tilt>
-        <span class="project-card__tag">Motion</span>
-        <div class="project-card__media">
-          <img src="https://i.postimg.cc/SR6XFmCz/fab88d81.gif" alt="2025 motion reel" loading="lazy" />
-        </div>
-        <div class="project-card__body">
-          <div><h3 class="title">2025 Motion Reel</h3><div class="meta"><span>Animation</span></div></div>
-          <span class="project-card__cta" aria-hidden="true">→</span>
-        </div>
+    <div class="container section section--tight">
+      <a class="next-project" href="fox-hills.html">
+        <div><span>Next project</span><strong>Fox Hills Golf &amp; Banquet</strong></div>
+        <strong aria-hidden="true">→</strong>
       </a>
     </div>
-  </section>
+  </main>
 
   <footer class="footer">
     <div class="container">
       <div class="footer__cta">
-        <h2 class="display reveal">Need <em>app branding</em> that scales?</h2>
-        <div class="reveal">
-          <a href="../contact.html" class="btn" data-magnetic="0.3">Start a Project <span class="arrow">→</span></a>
+        <div>
+          <h2>Let's work <em>together.</em></h2>
+          <p>Open to marketing and design roles and freelance projects.</p>
         </div>
+        <a class="btn" href="mailto:raymondjkennyiii@gmail.com">Email me <span aria-hidden="true">→</span></a>
       </div>
       <div class="footer__bottom">
-        <span>© 2025 Raymond Kenny</span>
-        <ul class="footer__socials" style="list-style:none">
+        <span>© 2026 Raymond Kenny</span>
+        <ul class="footer__links">
           <li><a href="mailto:raymondjkennyiii@gmail.com">Email</a></li>
           <li><a href="https://www.linkedin.com/in/raymond-kenny/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="../resume.html">Resume</a></li>
         </ul>
-        <span>Detroit, MI · Working worldwide</span>
+        <span>Metro Detroit, MI</span>
       </div>
     </div>
   </footer>
